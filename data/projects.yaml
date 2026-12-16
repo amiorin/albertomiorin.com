@@ -1,0 +1,12 @@
+- name: Crew
+  use: Work with agents
+  copy: "I run PocketContext on Crew. My AI agents pick up tasks and leave their drafts on a shared board. I review their work and decide what ships."
+- name: Atlas
+  use: Trace an answer
+  copy: "Build a wiki from your sources. Each cited page leads back to the passage it came from, so you can check an answer before you use it."
+- name: Links
+  use: Share a destination
+  copy: "Publish a short link on your own domain or turn it into a QR code. See which links people followed in the same workspace."
+- name: Forms
+  use: Hear from people
+  copy: "Ask one question at a time or show the whole form. Embed it on your site and keep every response in your own workspace."

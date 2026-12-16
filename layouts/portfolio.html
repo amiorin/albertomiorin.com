@@ -1,0 +1,19 @@
+{{ define "main" }}
+{{ partial "sidebar.html" (dict "context" . "disableSidebar" true) }}
+<main class="portfolio">
+<header class="hero">
+<div>
+<p class="kicker"><i></i> Founder, PocketContext</p>
+<h1>Alberto<br><em>Miorin.</em></h1>
+<p class="lede">I build and operate PocketContext solo with an AI crew. Drop lets you run open-source apps on your own private European server and take your data with you.</p>
+<div class="actions"><a class="action" href="https://www.pocketcontext.com/" data-event="pocketcontext_click">Visit PocketContext ↗</a><a class="text-action" href="/contact" data-event="hero_contact_click">Get in touch</a></div>
+</div>
+<img class="founder-portrait" src="/art/alberto-miorin.webp" alt="Alberto Miorin" width="768" height="768" fetchpriority="high">
+</header>
+<section id="projects"><header class="section-title"><div><p class="kicker">PocketContext Labs</p><h2>At home on Drop<span>.</span></h2></div><p>Choose an app and Drop gives it an isolated microVM in Europe. It sleeps when idle, wakes on request, and lets you download a portable backup. <a class="text-action" href="https://www.pocketcontext.com/drop/">How Drop works ↗</a></p></header>
+<div class="project-grid">{{ range site.Data.projects }}
+<a class="project" href="https://www.pocketcontext.com/{{ .name | lower }}/" data-event="project_click" data-project="{{ .name }}"><div class="card-copy"><small>{{ .use }}</small><h3>{{ .name }} <span aria-hidden="true">↗</span></h3><p>{{ .copy }}</p></div></a>
+{{ end }}</div></section>
+<section id="about" class="method"><h2>My story<span>.</span></h2><div class="story"><p>I started out as an engineer, then managed engineers at Zalando. At OneFootball, I was Director of Data Engineering.</p><p>Today I build PocketContext solo with a crew of AI agents. That shift changed my day-to-day: I can review an agent’s proposal in Crew, approve a release, and immediately use that app to run the business.</p><a class="text-action" href="https://www.pocketcontext.com/about/">About PocketContext ↗</a> <a class="text-action" href="https://www.linkedin.com/in/albertomiorin/">My LinkedIn ↗</a></div></section>
+<section class="reach"><div><h2>Write to <em>me.</em></h2><p>Trying one of the apps? I’d like to hear what worked and where you got stuck.</p></div>{{ partial "contact-form.html" . }}</section>
+</main>{{ end }}

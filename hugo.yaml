@@ -18,27 +18,15 @@ markup:
 
 menu:
   main:
-    - name: big-config
-      pageRef: /big-config
+    - name: PocketContext
+      url: "https://www.pocketcontext.com/"
       weight: 1
-    - name: big-container
-      pageRef: /big-container
-      weight: 1
-    - name: rama-jdbc
-      pageRef: /rama-jdbc
-      weight: 1
-    - name: rama-cdp
-      pageRef: /rama-cdp
-      weight: 1
-    - name: Search
+    - name: About me
+      url: "/#about"
       weight: 2
-      params:
-        type: search
-    - name: GitHub
-      weight: 3
-      url: "https://github.com/amiorin"
-      params:
-        icon: github
+    - name: Contact
+      pageRef: /contact
+      weight: 2
     - name: Linkedin
       weight: 3
       url: "https://www.linkedin.com/in/albertomiorin/"
@@ -46,6 +34,8 @@ menu:
         icon: linkedin
 
 params:
+  description: Alberto Miorin, solo founder of PocketContext, building open-source Post-SaaS apps with an AI crew.
+  images: ["/art/social.png"]
   blog:
     list:
       displayTags: true
@@ -65,6 +55,4 @@ params:
     enable: false
     base: "https://github.com/amiorin/albertomiorin.com/edit/main/content"
 
-services:
-  googleAnalytics:
-    id: G-QB480W4H6G
+enableRobotsTXT: true
