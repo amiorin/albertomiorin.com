@@ -95,3 +95,4 @@ body:has(.portfolio){background:var(--paper);color:var(--ink)}
 @media(max-width:800px){.section-title p{margin-block:1rem}.drop-print{width:100%;max-width:34rem;min-height:18rem}}
 .founder-portrait{display:block;width:100%;max-width:29rem;height:auto;justify-self:end;border-radius:3px;box-shadow:8px 8px 0 var(--action)}
 @media(max-width:800px){.founder-portrait{justify-self:start;width:calc(100% - 8px)}}
+@media(min-width:601px){.project-grid .project:last-child:nth-child(odd){grid-column:1/-1}.project-grid .project:last-child:nth-child(odd) .card-copy p{max-width:62ch}}

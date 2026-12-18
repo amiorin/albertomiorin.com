@@ -10,3 +10,6 @@
 - name: Forms
   use: Hear from people
   copy: "Ask one question at a time or show the whole form. Embed it on your site and keep every response in your own workspace."
+- name: Sites
+  use: Publish a website
+  copy: "This site runs on Sites. Publish a static website on your own domain with cookie-free visitor stats, instant rollback, and a built-in contact inbox."
