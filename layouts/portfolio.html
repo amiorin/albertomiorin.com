@@ -5,15 +5,19 @@
 <div>
 <p class="kicker"><i></i> Founder, PocketContext</p>
 <h1>Alberto<br><em>Miorin.</em></h1>
-<p class="lede">I build and operate PocketContext solo with an AI crew. Drop lets you run open-source apps on your own private European server and take your data with you.</p>
+<p class="lede">I build and operate PocketContext solo from Berlin with an AI crew — the 100% MIT open-source home for plain-English Wave 3 AI automations (replacing n8n, Make, and Zapier) and sleep-to-zero business apps (€0 when idle).</p>
 <div class="actions"><a class="action" href="https://www.pocketcontext.com/" data-event="pocketcontext_click">Visit PocketContext ↗</a><a class="text-action" href="/contact" data-event="hero_contact_click">Get in touch</a></div>
 </div>
 <img class="founder-portrait" src="/art/alberto-miorin.webp" alt="Alberto Miorin" width="768" height="768" fetchpriority="high">
 </header>
-<section id="projects"><header class="section-title"><div><p class="kicker">PocketContext Labs</p><h2>At home on Drop<span>.</span></h2></div><p>Choose an app and Drop gives it an isolated microVM in Europe. It sleeps when idle, wakes on request, and lets you download a portable backup. <a class="text-action" href="https://www.pocketcontext.com/drop/">How Drop works ↗</a></p></header>
+<section id="projects"><header class="section-title"><div><p class="kicker">PocketContext Labs · 100% MIT</p><h2>At home on Drop<span>.</span></h2></div><p>Six open-source apps built to run cleanly in Europe with portable backups you always own — from €5 prepaid self-serve to dedicated enterprise workflows. <a class="text-action" href="https://www.pocketcontext.com/drop/">How Drop works ↗</a></p></header>
+<div class="drop-tiers">
+<div class="drop-tier"><p class="tier-label">Drop Pay-As-You-Go <span>· drop.pocketcontext.com</span></p><p>Runs the <strong>5 vetted stock apps</strong> (Crew, Atlas, Forms, Links, Sites) starting from €5 prepaid — €0.01/hr awake, €0 idle, zero subscriptions.</p></div>
+<div class="drop-tier is-enterprise"><p class="tier-label">Drop Enterprise + Flow <span>· company.pocketcontext.com</span></p><p>Dedicated single-tenant hosting for <strong>Flow</strong> and team apps with <code>User · Builder · Admin</code> roles and a free <code>@company.com</code> demo.</p></div>
+</div>
 <div class="project-grid">{{ range site.Data.projects }}
-<a class="project" href="https://www.pocketcontext.com/{{ .name | lower }}/" data-event="project_click" data-project="{{ .name }}"><div class="card-copy"><small>{{ .use }}</small><h3>{{ .name }} <span aria-hidden="true">↗</span></h3><p>{{ .copy }}</p></div></a>
+<a class="project{{ if .enterprise }} is-enterprise{{ end }}" href="https://www.pocketcontext.com/{{ .name | lower }}/" data-event="project_click" data-project="{{ .name }}"><div class="card-copy"><small>{{ .use }}</small><h3>{{ .name }} <span aria-hidden="true">↗</span></h3><p>{{ .copy }}</p><span class="card-tier">{{ .tier }}</span></div></a>
 {{ end }}</div></section>
-<section id="about" class="method"><h2>My story<span>.</span></h2><div class="story"><p>I started out as an engineer, then managed engineers at Zalando. At OneFootball, I was Director of Data Engineering.</p><p>Today I build PocketContext solo with a crew of AI agents. That shift changed my day-to-day: I can review an agent’s proposal in Crew, approve a release, and immediately use that app to run the business.</p><a class="text-action" href="https://www.pocketcontext.com/about/">About PocketContext ↗</a> <a class="text-action" href="https://www.linkedin.com/in/albertomiorin/">My LinkedIn ↗</a></div></section>
+<section id="about" class="method"><h2>My story<span>.</span></h2><div class="story"><p>I started out as an engineer, then managed engineers at Zalando. At OneFootball, I was Director of Data Engineering.</p><p>Today I build and operate PocketContext solo from Berlin with a crew of AI agents. That Wave 3 way of working runs my day-to-day: agents pick up work in Crew, stay grounded in Atlas, and automate pipelines in Flow — always pausing for my explicit approval before anything ships.</p><a class="text-action" href="https://www.pocketcontext.com/about/">About PocketContext ↗</a> <a class="text-action" href="https://www.linkedin.com/in/albertomiorin/">My LinkedIn ↗</a></div></section>
 <section class="reach"><div><h2>Write to <em>me.</em></h2><p>Trying one of the apps? I’d like to hear what worked and where you got stuck.</p></div><div class="reach-cta"><p>Want to try Drop, ask about an app, or share what you’re building? I read every note myself.</p><a class="action" href="/contact" data-event="footer_contact_click">Send me a message →</a></div></section>
 </main>{{ end }}

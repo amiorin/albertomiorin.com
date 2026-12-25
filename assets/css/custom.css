@@ -99,4 +99,17 @@ body:has(.portfolio){background:var(--paper);color:var(--ink)}
 .reach{align-items:center}
 .reach-cta{display:flex;flex-direction:column;align-items:flex-start;gap:1.25rem}
 .reach-cta p{margin:0;max-width:42ch}
+.drop-tiers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;margin-bottom:1.5rem}
+.drop-tier{border:1px solid var(--line);background:var(--panel);padding:1.1rem 1.35rem}
+.drop-tier.is-enterprise{border-color:var(--accent)}
+.tier-label{font:600 .78rem/1.45 ui-monospace,monospace;letter-spacing:.05em;text-transform:uppercase;color:var(--ink);margin:0 0 .45rem}
+.tier-label span{color:var(--muted);font-weight:500;text-transform:none;letter-spacing:0}
+.drop-tier.is-enterprise .tier-label{color:var(--accent)}
+.drop-tier p:last-child{margin:0;font-size:.96rem;line-height:1.55;color:var(--muted)}
+.drop-tier strong{color:var(--ink);font-weight:600}
+.drop-tier code{font:500 .84em ui-monospace,monospace;color:var(--ink);white-space:nowrap}
+.card-tier{display:block;margin-top:auto;padding-top:.85rem;border-top:1px solid var(--line);font:500 .76rem/1.4 ui-monospace,monospace;letter-spacing:.04em;color:var(--muted)}
+.project.is-enterprise{border-color:var(--accent)}
+.project.is-enterprise .card-tier{color:var(--accent)}
+@media(max-width:600px){.drop-tiers{grid-template-columns:1fr}}
 .hp-field{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
